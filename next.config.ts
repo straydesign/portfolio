@@ -23,6 +23,9 @@ const nextConfig: NextConfig = {
       // The About page merged into the homepage as an anchor section.
       { source: '/about', destination: '/#about', permanent: true },
       { source: '/work', destination: '/#work', permanent: true },
+      // Short link to the DoorDash case study deck on the share host (Tom 2026-12-15, for the
+      // LinkedIn post). Temporary on purpose, so the destination can change later.
+      { source: '/doordash', destination: 'https://share.straywebdesign.co/doordash/', permanent: false },
     ];
   },
 };
